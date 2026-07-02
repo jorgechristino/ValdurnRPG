@@ -1,0 +1,79 @@
+# ---------------------------------------------------------------
+# .gitignore para projeto Unity — Valdurn
+# ---------------------------------------------------------------
+# Pastas geradas pela Unity (nunca versionar)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Cache de assets e artefatos
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.slnx
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Arquivos do sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDEs
+.idea/
+.vs/
+.vscode/
+*.swp
+
+# Crash reports da Unity
+sysinfo.txt
+crashlytics-build.properties
+
+# Build results
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Chaves e segredos (NUNCA commitar)
+.env
+.env.*
+*.env
+secrets.json
+secrets.*.json
+credentials.json
+appsettings.*.json
+*.key
+*.pem
+*.pfx
+*.p12
+*.keystore
+*.jks
+apikey*
+api_key*
+*token*.txt
+mcp.json
+.mcp.json
+.claude/settings.local.json
